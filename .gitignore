@@ -1,0 +1,8 @@
+# Node modules
+node_modules/
+
+# Downloads folder
+downloads/
+
+# Log files
+*.log
