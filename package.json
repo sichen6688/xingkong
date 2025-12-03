@@ -1,0 +1,1 @@
+{\n  \"name\": \"xingkong\",\n  \"version\": \"1.0.0\",\n  \"description\": \"A new project\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"test\": \"echo 'Error: no test specified' && exit 1\"\n  },\n  \"author\": \"sichen6688\",\n  \"license\": \"ISC\"\n}
