@@ -1,8 +1,19 @@
-# Node modules
 node_modules/
+.next/
+dist/
+build/
+out/
 
-# Downloads folder
-downloads/
+.env
+.env.*
+!.env.example
 
-# Log files
 *.log
+.DS_Store
+.idea/
+.vscode/
+
+# 生成产物 / 素材缓存
+/tmp/
+/outputs/
+/assets-cache/
